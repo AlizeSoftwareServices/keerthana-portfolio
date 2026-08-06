@@ -12,19 +12,24 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   project,
   index,
 }) => {
-  // row 0: left to right (-100)
-  // row 1: right to left (100)
-  // row 2: left to right (-100)
   const rowIndex = Math.floor(index / 3);
+  const colIndex = index % 3;
   const isLeftToRight = rowIndex % 2 === 0;
-  const initialX = isLeftToRight ? -100 : 100;
+  
+  // Use a subtle 30px slide to prevent cards from colliding/crossing boundaries
+  const initialX = isLeftToRight ? -30 : 30;
+  
+  // Smart wave stagger: 
+  // If sliding from Left, leftmost card (col 0) appears first.
+  // If sliding from Right, rightmost card (col 2) appears first.
+  const staggerDelay = isLeftToRight ? colIndex * 0.15 : (2 - colIndex) * 0.15;
 
   return (
     <motion.div
       initial={{ opacity: 0, x: initialX, y: 30 }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-50px" }}
-      transition={{ duration: 0.6, ease: "easeOut", delay: (index % 3) * 0.1 }}
+      viewport={{ once: true, margin: "-10%" }}
+      transition={{ duration: 0.6, ease: "easeOut", delay: staggerDelay }}
       className="group relative bg-white border border-[#94A3B8]/80 rounded-3xl p-4 sm:p-6 lg:p-7 shadow-card hover:shadow-2xl hover:border-[#2563EB] hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between"
     >
       <div>
