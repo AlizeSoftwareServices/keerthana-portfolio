@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Sparkles, Wifi } from 'lucide-react';
 import { soundManager } from '../../utils/audio';
@@ -39,6 +39,14 @@ export const CardStackCarousel: React.FC<CardStackCarouselProps> = ({
     soundManager.playClick();
     setActiveIndex((activeIndex - 1 + screens.length) % screens.length);
   };
+
+  // Auto-slide every 1.5 seconds
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveIndex((activeIndex + 1) % screens.length);
+    }, 1500);
+    return () => clearInterval(timer);
+  }, [activeIndex, screens.length, setActiveIndex]);
 
   return (
     <div className="relative w-full max-w-sm sm:max-w-md mx-auto h-[580px] sm:h-[680px] flex items-center justify-center perspective-1000 select-none">
