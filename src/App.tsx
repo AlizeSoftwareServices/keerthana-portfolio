@@ -39,7 +39,7 @@ export function App() {
   };
 
   const handleOpenResume = () => {
-    window.open('https://drive.google.com/file/d/1q2Cesq6My2T-5GKgNCdzEFz3_BNuRuGr/view?usp=sharing', '_blank');
+    window.open('https://drive.google.com/file/d/1YmFLPecTL7FXirDPVHvtARGn0OS3NPCf/view?usp=drivesdk', '_blank');
   };
 
   const scrollToSection = (id: string) => {
