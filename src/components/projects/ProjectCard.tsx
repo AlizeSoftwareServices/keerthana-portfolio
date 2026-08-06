@@ -5,17 +5,26 @@ import type { Project } from '../../data/projectsData';
 
 interface ProjectCardProps {
   project: Project;
+  index: number;
 }
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({
   project,
+  index,
 }) => {
+  // row 0: left to right (-100)
+  // row 1: right to left (100)
+  // row 2: left to right (-100)
+  const rowIndex = Math.floor(index / 3);
+  const isLeftToRight = rowIndex % 2 === 0;
+  const initialX = isLeftToRight ? -100 : 100;
+
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.45 }}
+      initial={{ opacity: 0, x: initialX, y: 30 }}
+      whileInView={{ opacity: 1, x: 0, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.6, ease: "easeOut", delay: (index % 3) * 0.1 }}
       className="group relative bg-white border border-[#94A3B8]/80 rounded-3xl p-4 sm:p-6 lg:p-7 shadow-card hover:shadow-2xl hover:border-[#2563EB] hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between"
     >
       <div>
