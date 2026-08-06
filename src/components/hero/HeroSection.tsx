@@ -15,7 +15,6 @@ import { LinkedInIcon } from '../common/SocialIcons';
 import { Button } from '../common/Button';
 import { RESUME_DATA } from '../../data/resumeData';
 import { soundManager } from '../../utils/audio';
-import { InteractiveTerminal } from '../terminal/InteractiveTerminal';
 
 interface HeroSectionProps {
   onNavigateToProjects: () => void;
@@ -225,15 +224,65 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 {RESUME_DATA.email}
               </a>
             </div>
-          </motion.div>          {/* Right — Interactive Terminal */}
+          </motion.div>          {/* Right — Floating Domain Objects */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.55, delay: 0.15 }}
-            className="hidden lg:flex justify-center items-center relative w-full"
+            className="hidden lg:flex justify-center items-center relative w-full h-[500px]"
           >
-            <div className="w-full max-w-[500px]">
-              <InteractiveTerminal />
+            
+            {/* Core Floating Object */}
+            <div className="relative w-full h-full flex items-center justify-center">
+              
+              {/* Central Glowing Phone/App Icon */}
+              <motion.div
+                animate={{ y: [0, -20, 0] }}
+                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+                className="relative z-20 w-64 h-64 bg-gradient-to-tr from-[#2563EB] to-[#60A5FA] rounded-[40px] shadow-2xl flex items-center justify-center -rotate-3 border-4 border-white/20 backdrop-blur-xl"
+              >
+                <Smartphone size={100} className="text-white drop-shadow-xl" />
+                
+                {/* Embedded React/Code Icon */}
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <motion.div
+                    animate={{ rotate: 360 }}
+                    transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                    className="w-32 h-32 border border-white/30 rounded-full"
+                  />
+                  <motion.div
+                    animate={{ rotate: -360 }}
+                    transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+                    className="absolute w-40 h-40 border border-white/20 rounded-full"
+                  />
+                </div>
+              </motion.div>
+
+              {/* Floating Tech Badges */}
+              <motion.div
+                animate={{ y: [0, -15, 0], x: [0, 10, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+                className="absolute top-[20%] right-[15%] z-30 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex flex-col items-center gap-1"
+              >
+                <div className="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 mb-1">
+                  <Database size={24} />
+                </div>
+                <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Backend</p>
+              </motion.div>
+
+              <motion.div
+                animate={{ y: [0, 20, 0], x: [0, -10, 0] }}
+                transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+                className="absolute bottom-[25%] left-[10%] z-30 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex flex-col items-center gap-1"
+              >
+                <div className="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 mb-1">
+                  <Layers size={24} />
+                </div>
+                <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Architecture</p>
+              </motion.div>
+
+              {/* Ambient Glows */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-blue-400/20 rounded-full blur-[80px] pointer-events-none -z-10" />
             </div>
             
             {/* Floating UI Elements around Terminal */}
