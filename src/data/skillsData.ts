@@ -35,7 +35,7 @@ export const SKILLS_DATA: Skill[] = [
     description: 'Cross-platform CLI & Expo architecture, custom native bridges, 60fps animations, memory management, and clean architecture.',
     iconName: 'Smartphone',
     highlight: true,
-    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp E-Commerce', 'Mamsum Meat E-Commerce']
+    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp E-Commerce', 'Mamisum Meat E-Commerce']
   },
   {
     name: 'Android SDK (Java & Kotlin)',
@@ -118,7 +118,7 @@ export const SKILLS_DATA: Skill[] = [
     description: 'High-throughput asynchronous RESTful API servers, JWT/OAuth2 authentication, middleware pipelines, rate-limiting, and error handling.',
     iconName: 'Server',
     highlight: true,
-    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp', 'Mamsum', 'Alize Software Services']
+    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp', 'Mamisum', 'Alize Software Services']
   },
   {
     name: 'RESTful API Architecture',
@@ -128,7 +128,7 @@ export const SKILLS_DATA: Skill[] = [
     description: 'Stateless resource design, versioning, pagination, payload optimization, OpenAPI documentation, and robust status code contracts.',
     iconName: 'Globe2',
     highlight: true,
-    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamsum', 'Alize Live Systems', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance']
+    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamisum', 'Alize Live Systems', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance']
   },
   {
     name: 'Retrofit & Volley',
@@ -146,7 +146,7 @@ export const SKILLS_DATA: Skill[] = [
     experienceYears: '4+ Yrs',
     description: 'Modern asynchronous patterns (async/await, Promises), closures, prototypal inheritance, strict typing, and functional primitives.',
     iconName: 'FileCode2',
-    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamsum', 'Alize Live Systems', 'Developer Portfolio', 'Internal Dashboards']
+    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamisum', 'Alize Live Systems', 'Developer Portfolio', 'Internal Dashboards']
   },
 
   // Databases & Cloud
@@ -158,7 +158,7 @@ export const SKILLS_DATA: Skill[] = [
     description: 'Document schema design, aggregation pipelines, compound indexing for millisecond queries, replica set transactions, and shard keys.',
     iconName: 'Database',
     highlight: true,
-    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp', 'Mamsum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall']
+    projectsUsedIn: ['Unique ID Chat Application', 'NurseryApp', 'Mamisum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall']
   },
   {
     name: 'Firebase (Auth, Firestore, Storage)',
@@ -197,7 +197,7 @@ export const SKILLS_DATA: Skill[] = [
     experienceYears: '5+ Yrs',
     description: 'Advanced Android IDE debugging, APK/AAB build variants, Proguard/R8 code shrinking, layout inspectors, and profilers.',
     iconName: 'Terminal',
-    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamsum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance', 'Key2Exam', 'Ishop']
+    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamisum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance', 'Key2Exam', 'Ishop']
   },
   {
     name: 'Git & GitHub Collaboration',
@@ -206,7 +206,7 @@ export const SKILLS_DATA: Skill[] = [
     experienceYears: '5+ Yrs',
     description: 'Git flow branching strategies, pull requests, semantic versioning, resolving merge conflicts, and automated code review workflows.',
     iconName: 'GitBranch',
-    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamsum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance', 'Key2Exam', 'Ishop']
+    projectsUsedIn: ['Unique ID Chat', 'NurseryApp', 'Mamisum', 'Billing Software', 'Grocery App', 'NEMS', 'Gillgall', 'OneGlance', 'Key2Exam', 'Ishop']
   }
 ];
 

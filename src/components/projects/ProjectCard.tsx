@@ -2,17 +2,13 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 import type { Project } from '../../data/projectsData';
-import { Button } from '../common/Button';
-import { soundManager } from '../../utils/audio';
 
 interface ProjectCardProps {
   project: Project;
-  onOpenCaseStudy: (projectId: string) => void;
 }
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({
   project,
-  onOpenCaseStudy,
 }) => {
   return (
     <motion.div
@@ -69,21 +65,6 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             </span>
           ))}
         </div>
-      </div>
-
-      {/* Action Footer */}
-      <div className="pt-4 border-t border-[#2563EB]/10 flex items-center justify-end gap-3">
-        <Button
-          variant="outline"
-          size="sm"
-          onClick={() => {
-            soundManager.playClick();
-            onOpenCaseStudy(project.id);
-          }}
-          className="text-xs"
-        >
-          View More
-        </Button>
       </div>
     </motion.div>
   );

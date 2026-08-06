@@ -154,8 +154,8 @@ export const PROJECTS_DATA: Project[] = [
     liveDemoUrl: 'https://demo-nursery-app.internal'
   },
   {
-    id: 'mamsum-ecommerce',
-    title: 'Mamsum – Meat E-Commerce & Subscription Delivery',
+    id: 'mamisum-ecommerce',
+    title: 'Mamisum – Meat E-Commerce & Subscription Delivery',
     category: 'ecommerce',
     categoryLabel: 'E-Commerce & Delivery',
     period: 'Aug 2025 – Oct 2025',
@@ -194,7 +194,7 @@ export const PROJECTS_DATA: Project[] = [
       realtime: 'RESTful polling & high-priority alert triggers'
     },
     mockScreens: {
-      title: 'Mamsum Merchant & Order Hub',
+      title: 'Mamisum Merchant & Order Hub',
       subtitle: 'Order #MS-4412 Verified',
       accent: 'from-rose-600 to-orange-500',
       items: [
@@ -205,7 +205,7 @@ export const PROJECTS_DATA: Project[] = [
       ]
     },
     githubUrl: 'https://github.com',
-    liveDemoUrl: 'https://demo-mamsum.internal'
+    liveDemoUrl: 'https://demo-mamisum.internal'
   },
   {
     id: 'billing-software-suite',

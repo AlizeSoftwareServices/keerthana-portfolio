@@ -80,9 +80,7 @@ export function App() {
         <EducationSection />
 
         {/* Section 6: Featured Projects (Crisp Slate Surface #F6F8FC) */}
-        <ProjectsSection
-          onOpenCaseStudy={handleOpenCaseStudy}
-        />
+        <ProjectsSection />
 
         {/* Section 7: Work Experience Timeline (Pure White #FFFFFF) */}
         <ExperienceSection />

@@ -87,7 +87,7 @@ export const InteractiveTerminal: React.FC = () => {
             <p className="text-[#94A3B8] font-bold">Shipped Commercial Products (9+):</p>
             <p>1. <span className="text-white font-bold">Unique ID Chat & Video</span>: Real-time Agora RTC calling with zero-phone auth</p>
             <p>2. <span className="text-white font-bold">NurseryApp</span>: Botanical e-commerce marketplace & vendor inventory</p>
-            <p>3. <span className="text-white font-bold">Mamsum</span>: Meat delivery & recurring subscription system</p>
+            <p>3. <span className="text-white font-bold">Mamisum</span>: Meat delivery & recurring subscription system</p>
             <p>4. <span className="text-white font-bold">Dheep</span>: Instant messaging with Room offline synchronization</p>
             <p>5. <span className="text-white font-bold">Retail POS Engine</span>: Thermal receipt printing & barcode scanning</p>
           </div>

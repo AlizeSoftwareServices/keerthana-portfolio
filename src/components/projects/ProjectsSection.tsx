@@ -6,13 +6,7 @@ import { CardStackCarousel, type AppScreen } from './CardStackCarousel';
 import { PROJECTS_DATA, PROJECT_CATEGORIES } from '../../data/projectsData';
 import { soundManager } from '../../utils/audio';
 
-interface ProjectsSectionProps {
-  onOpenCaseStudy: (projectId: string) => void;
-}
-
-export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
-  onOpenCaseStudy,
-}) => {
+export const ProjectsSection: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState<string>('all');
   const [activeCarouselIndex, setActiveCarouselIndex] = useState(0);
 
@@ -164,10 +158,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                onOpenCaseStudy={onOpenCaseStudy}
+              <ProjectCard 
+                key={project.id} 
+                project={project} 
               />
             ))}
           </AnimatePresence>
