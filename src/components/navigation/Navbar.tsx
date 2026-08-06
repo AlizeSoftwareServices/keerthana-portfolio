@@ -38,6 +38,21 @@ export const Navbar: React.FC<NavbarProps> = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const handleScrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    e.preventDefault();
+    soundManager.playClick();
+    if (mobileMenuOpen) {
+      setMobileMenuOpen(false);
+    }
+    const el = document.getElementById(id);
+    if (el) {
+      // Small delay for mobile menu to close before scrolling
+      setTimeout(() => {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }, 50);
+    }
+  };
+
   const navLinks = [
     { label: 'About', href: '#about', id: 'about' },
     { label: 'Skills', href: '#skills', id: 'skills' },
@@ -84,7 +99,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
                 <a
                   key={link.id}
                   href={link.href}
-                  onClick={() => soundManager.playClick()}
+                  onClick={(e) => handleScrollToSection(e, link.id)}
                   className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${
                     isActive
                       ? 'text-[#2563EB] bg-[#FFF0EB] font-semibold'
@@ -143,10 +158,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
                   <a
                     key={link.id}
                     href={link.href}
-                    onClick={() => {
-                      soundManager.playClick();
-                      setMobileMenuOpen(false);
-                    }}
+                    onClick={(e) => handleScrollToSection(e, link.id)}
                     className={`flex items-center px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                       isActive
                         ? 'bg-[#FFF0EB] text-[#2563EB] font-semibold'
