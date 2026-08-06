@@ -54,9 +54,9 @@ export const RESUME_DATA: ResumeData = {
     "Full Stack Node.js Developer",
     "UI/UX Design Craftsman"
   ],
-  email: "keerthanasrivatsa@gmail.com",
-  phone: "+918526838993",
-  formattedPhone: "+91 85268 38993",
+  email: "keerthanasiriyalu@gmail.com",
+  phone: "+917010380549",
+  formattedPhone: "+91 70103 80549",
   location: "Tiruvarur, Tamil Nadu, India",
   address: "9/6, Perumal Kovil Mela Veedhi, Madappuram, Tiruvarur, Tamil Nadu",
   bio: "Full Stack Mobile Application Developer with 5+ years of production experience engineering native Android and cross-platform React Native systems. Master of real-time communication architectures including Socket.IO websockets and Agora SDK low-latency voice/video calling. Proven track record across 9+ commercial applications spanning real-time messaging, e-commerce, telehealth, and enterprise operations.",
@@ -132,10 +132,10 @@ export const RESUME_DATA: ResumeData = {
       institution: "Sri G.R.M. Girls' Hr. Sec. School, Tiruvarur",
       universityOrBoard: "Tamil Nadu State Board",
       year: "2011",
-      score: "87%",
+      score: "67%",
       type: "schooling",
       highlights: [
-        "Top academic standing in Mathematics and Computer Science"
+        "Core focus on Mathematics and Biology"
       ]
     },
     {
@@ -153,8 +153,8 @@ export const RESUME_DATA: ResumeData = {
   socialLinks: {
     github: "https://github.com",
     linkedin: "https://www.linkedin.com/in/keerthana-siriyalu-649ab6b5",
-    email: "mailto:keerthanasrivatsa@gmail.com",
-    phone: "tel:+918526838993",
-    whatsapp: "https://wa.me/918526838993?text=Hi%20Keerthana,%20I%20reviewed%20your%20portfolio%20and%20would%20love%20to%20connect!"
+    email: "mailto:keerthanasiriyalu@gmail.com",
+    phone: "tel:+917010380549",
+    whatsapp: "https://wa.me/917010380549?text=Hi%20Keerthana,%20I%20reviewed%20your%20portfolio%20and%20would%20love%20to%20connect!"
   }
 };

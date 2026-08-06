@@ -15,6 +15,7 @@ import { LinkedInIcon } from '../common/SocialIcons';
 import { Button } from '../common/Button';
 import { RESUME_DATA } from '../../data/resumeData';
 import { soundManager } from '../../utils/audio';
+import { InteractiveTerminal } from '../terminal/InteractiveTerminal';
 
 interface HeroSectionProps {
   onNavigateToProjects: () => void;
@@ -224,33 +225,25 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 {RESUME_DATA.email}
               </a>
             </div>
-          </motion.div>          {/* Right — Profile Image Container */}
+          </motion.div>          {/* Right — Interactive Terminal */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.55, delay: 0.15 }}
-            className="hidden lg:flex justify-center items-center relative"
+            className="hidden lg:flex justify-center items-center relative w-full"
           >
-            <div className="relative w-full max-w-md aspect-[3/4] rounded-3xl overflow-hidden border-8 border-white shadow-2xl bg-slate-200">
-              <img 
-                src="/profile.png" 
-                alt="Profile" 
-                className="w-full h-full object-cover"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop";
-                }}
-              />
-              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-black/10 pointer-events-none" />
+            <div className="w-full max-w-[500px]">
+              <InteractiveTerminal />
             </div>
             
-            {/* Floating UI Elements around Image */}
-            <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-3">
+            {/* Floating UI Elements around Terminal */}
+            <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-3 z-10">
               <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
                 <Code2 className="w-5 h-5" />
               </div>
               <div>
                 <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Expertise</p>
-                <p className="text-sm font-black text-slate-800">Mobile & Web</p>
+                <p className="text-sm font-black text-slate-800">Mobile</p>
               </div>
             </div>
           </motion.div>
