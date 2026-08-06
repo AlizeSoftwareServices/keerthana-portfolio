@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+
 import { Briefcase, AppWindow, Zap, Code2, Users, Layers } from 'lucide-react';
 import { RESUME_DATA } from '../../data/resumeData';
 
@@ -48,21 +48,17 @@ export const MetricsGrid: React.FC = () => {
       {/* Ambient background glow */}
       <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-slate-700/30 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto relative z-10">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
-          {metrics.map((metric, i) => {
+      <div className="w-full relative z-10 flex overflow-hidden group pause-marquee">
+        <div className="flex shrink-0 animate-marquee-css gap-3 sm:gap-4 pr-3 sm:pr-4">
+          {[...metrics, ...metrics].map((metric, i) => {
             const Icon = metric.icon;
             return (
-              <motion.div
+              <div
                 key={i}
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="p-4 sm:p-5 rounded-2xl bg-slate-800/90 border border-slate-700/50 shadow-lg hover:border-slate-600 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group backdrop-blur-sm"
+                className="w-[220px] sm:w-[260px] shrink-0 p-4 sm:p-5 rounded-2xl bg-slate-800/90 border border-slate-700/50 shadow-lg hover:border-slate-600 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group/card backdrop-blur-sm"
               >
                 <div className="flex items-center justify-between mb-3">
-                  <div className="p-2 rounded-xl bg-slate-700 border border-slate-600 text-[#94A3B8] group-hover:scale-110 transition-all">
+                  <div className="p-2 rounded-xl bg-slate-700 border border-slate-600 text-[#94A3B8] group-hover/card:scale-110 transition-all">
                     <Icon className="w-4 h-4" />
                   </div>
                 </div>
@@ -78,7 +74,7 @@ export const MetricsGrid: React.FC = () => {
                     {metric.subtext}
                   </p>
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>

@@ -7,7 +7,9 @@ import {
   Mail,
   Smartphone,
   Database,
-  Terminal
+  Terminal,
+  Zap,
+  Layers
 } from 'lucide-react';
 import { LinkedInIcon } from '../common/SocialIcons';
 import { Button } from '../common/Button';
@@ -115,6 +117,23 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 2.5 }}
           className="absolute bottom-[30%] right-[12%] w-12 h-12 rounded-full border-4 border-[#94A3B8]/15"
         />
+
+        {/* 2 New Floating Elements */}
+        <motion.div
+          animate={{ y: [0, -35, 0], rotate: [0, -20, 0] }}
+          transition={{ duration: 7.5, repeat: Infinity, ease: "easeInOut", delay: 3 }}
+          className="absolute top-[45%] left-[25%] text-[#F59E0B]/15"
+        >
+          <Zap size={44} />
+        </motion.div>
+
+        <motion.div
+          animate={{ y: [0, 30, 0], x: [0, 15, 0] }}
+          transition={{ duration: 8.5, repeat: Infinity, ease: "easeInOut", delay: 4 }}
+          className="absolute bottom-[15%] right-[30%] text-[#10B981]/15"
+        >
+          <Layers size={50} />
+        </motion.div>
       </div>
 
 

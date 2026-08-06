@@ -66,6 +66,7 @@ export default {
         'gradient-x': 'gradient-x 8s ease infinite',
         'shimmer': 'shimmer 2.5s linear infinite',
         'glow-line': 'glow-line 3s ease-in-out infinite',
+        'marquee': 'marquee 25s linear infinite',
       },
       keyframes: {
         float: {
@@ -83,6 +84,10 @@ export default {
         'glow-line': {
           '0%, 100%': { opacity: '0.3', transform: 'scaleX(0.95)' },
           '50%': { opacity: '1', transform: 'scaleX(1.05)' },
+        },
+        marquee: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
         }
       },
       boxShadow: {
